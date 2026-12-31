@@ -14,6 +14,8 @@ Changes to the plugins in the `uehaj-marketplace` marketplace. Versions are the 
   other pane.
 
 ### Added
+- uehaj 0.7.0: `rattle-intent`, which checks whether a proved Rattle contract matches the request, and reports the
+  evidence.
 - CI (`.github/workflows/check.yml`): `scripts/check-versions.py` (each plugin's version in `marketplace.json`
   equals its `plugin.json`), the gh-issue-map tests, `claude plugin validate`, the decision-pane tests.
 
