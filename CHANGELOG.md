@@ -10,6 +10,10 @@ Changes to the plugins in the `uehaj-marketplace` marketplace. Versions are the 
   hint in English points to the English section, "What to add to CLAUDE.md".
 
 ### Fixed
+- uehaj 0.7.2: `rattle-intent` first checks that the proof is in force (`proved = False`, `unproved`, added axioms);
+  a broken body that still builds no longer counts as a weak contract without a concrete wrong answer; the build
+  script stops instead of overwriting an existing copy and keeps the build's exit code; the `.dev` command runs; and the
+  request text is not sent to an outside service without permission.
 - uehaj 0.7.1: `rattle-intent` no longer reads a failed proof between two contracts as a verdict; it asks for a concrete
   value that keeps only one of them.
 - `run-interactive`: a working directory or `--log` path with spaces no longer breaks the command it runs in the
