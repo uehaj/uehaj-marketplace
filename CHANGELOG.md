@@ -9,8 +9,9 @@ Changes to the plugins in the `uehaj-marketplace` marketplace. Versions are the 
 - uehaj 0.8.0: `rattle-intent` can draw the contract for people who do not read the formulas: the answers the contract
   allows, found by searching a copy of its formulas in a short program and not from the body, with the searched range
   and the cases that were checked against the Rattle formulas. The new
-  `references/figures.md` has the rules and suggests figures for nine common contract patterns. Concrete cases now include a
-  chain of calls when an answer feeds the next call.
+  `references/figures.md` has the rules and suggests figures for nine contract patterns. Concrete cases now include a
+  chain of calls when an answer feeds the next call, answers may be a set or a property, and, when a dialogue is
+  possible, people are asked for the expected answer before they see what the contract allows.
 - decision-pane 0.1.7: the README is in English (`README.md`) and Japanese (`README.ja.md`); the empty pane's setup
   hint in English points to the English section, "What to add to CLAUDE.md".
 
